@@ -34,17 +34,17 @@ const descricoes = [
     "Um movimento artistico, trabalho de artes.",
     "Slide sobre uma civilização nativo-americana para Historia.",
     "Slide que fiz para aula de projeto de vida, o tema era livre.",
-    "Dia em que o ***** ***** me sorteou num grupo com o Denilson e fizemos nosso primeiro slide. Último de 2024.",
-    "Agora em 2025, primeiro slide do *****, pra aquecer.",
-    "Segundo slide do *****, até com música pra alegrar o *****",
-    "Terceiro e último slide do ***** de 2025, ***** Dono Do RCO.",
+    "Dia em que fui sorteado com o Denilson para um grupo, e fizemos nosso primeiro slide. Último de 2024.",
+    "Agora em 2025, primeiro slide do ano, esse fico muito bom, vale a pena dar uma olhada!",
+    "Slidezinho pra ganhar nota, nada demais aqui.",
+    "Uma sátira com slides do RCO, na época copiavamos muito esses slides.",
     "Slide <em>Absolute cinema</em> pra sociologia. Nossa apresentação durou uma aula inteira! Última de 2025.",
-    "Pra continuar a tradição de 2025: <em>'É o café tão bom!'</em>. A ideia foi do Borges!",
-    "Slide rosa para diferenciar",
-    "Apresentação sobre uma redção nota 1000 no ENEM pra aula de português",
-    "Storytelling com personagens <strong>icônicos</strong>: ***** Smith, Peagá e Gorjão",
-    "Slide ruim porque o ***** fico chato e não quer mais slides legais >:(",
-    "Slide da escola literaria Arcadismo para português"
+    "<em>'É a cafeteria tão boa!'</em>. Idealizado por Borges.",
+    "Slide rosa para diferenciar.",
+    "Apresentação sobre uma redção nota 1000 no ENEM pra aula de português.",
+    "Storytelling com personagens <strong>icônicos</strong>: Jozé *****, Peagá e Gorjão. Fizemos um teatro na sala!",
+    "Slide feito para <s>pessoa que não deve ser nomeada</s> <strong><em>TEXTO REMOVIDO</em></strong> ",
+    "Slide da escola literária Arcadismo para português"
 ]
 const links = [
     "https://docs.google.com/presentation/d/1ojeXRv7zWK64sb4I9tMKGQKlq72S_q0Jfg2ugY5UQ9U/edit?usp=sharing",
