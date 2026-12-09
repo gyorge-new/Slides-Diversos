@@ -42,7 +42,7 @@ const descricoes = [
     "<em>'É a cafeteria tão boa!'</em>. Idealizado por Borges.",
     "Slide rosa para diferenciar.",
     "Apresentação sobre uma redção nota 1000 no ENEM pra aula de português.",
-    "Storytelling com personagens <strong>icônicos</strong>: Jozé *****, Peagá e Gorjão. Fizemos um teatro na sala!",
+    "Storytelling com personagens <strong>icônicos</strong>: Jozé Dias Peagá e Gorjão. Fizemos um teatro na sala!",
     "Slide feito para <s>pessoa que não deve ser nomeada</s> <strong><em>TEXTO REMOVIDO</em></strong> ",
     "Slide da escola literária Arcadismo para português"
 ]
